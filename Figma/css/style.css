@@ -1,0 +1,596 @@
+/* Мобильные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background: #1a1a1a;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    padding: 0 20px;
+    max-width: 100%;
+}
+
+/* Мобильная навигация */
+.navbar {
+    background: #1a1a1a;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #d4af37;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.mobile-menu-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.mobile-menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: #d4af37;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #1a1a1a;
+    flex-direction: column;
+    padding: 20px;
+    border-top: 1px solid #333;
+}
+
+.nav-menu.active {
+    display: flex;
+}
+
+.nav-menu li {
+    list-style: none;
+    margin: 10px 0;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 12px 0;
+    display: block;
+    border-bottom: 1px solid #333;
+}
+
+/* Герой секция для мобильных */
+.hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px 40px;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 2.2rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-content h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    color: #d4af37;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-button {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    padding: 16px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    max-width: 280px;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    text-align: center;
+    color: #d4af37;
+}
+
+.scroll-indicator span {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.arrow {
+    font-size: 1.2rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Премиум секция */
+.premium {
+    padding: 60px 0;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.premium h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #1a1a1a;
+    font-weight: 300;
+}
+
+.features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #d4af37;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Сорта пива */
+.beers {
+    padding: 60px 0;
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+}
+
+.beers h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.beer-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.beer-card {
+    background: #2d2d2d;
+    padding: 2rem 1.5rem;
+    border-radius: 15px;
+    border: 1px solid #d4af37;
+}
+
+.beer-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.beer-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #d4af37;
+}
+
+.beer-card p {
+    color: #ccc;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.beer-price {
+    background: #d4af37;
+    color: #1a1a1a;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: inline-block;
+}
+
+/* Отзывы */
+.stories {
+    padding: 60px 0;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.stories h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #1a1a1a;
+    font-weight: 300;
+}
+
+.testimonials-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.testimonial {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.user-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    background: #d4af37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #1a1a1a;
+    flex-shrink: 0;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-info h4 {
+    margin: 0;
+    color: #1a1a1a;
+    font-size: 1rem;
+}
+
+.user-info span {
+    color: #666;
+    font-size: 0.8rem;
+}
+
+.rating {
+    color: #d4af37;
+    font-size: 1rem;
+}
+
+.testimonial p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: #333;
+    line-height: 1.4;
+}
+
+.review-date {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+/* Приложение */
+.app {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: white;
+    text-align: center;
+}
+
+.app h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    font-weight: 300;
+}
+
+.app p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.app-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.phone-mockup {
+    width: 280px;
+    height: 500px;
+    background: #333;
+    border-radius: 30px;
+    margin: 0 auto;
+    padding: 12px;
+    border: 2px solid #d4af37;
+}
+
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 25px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.app-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.beer-item {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.beer-item.active {
+    background: rgba(212, 175, 55, 0.3);
+    border: 1px solid #d4af37;
+}
+
+.app-order-btn {
+    background: #d4af37;
+    color: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    margin-top: auto;
+    font-size: 1rem;
+}
+
+.download-section h3 {
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+}
+
+.download-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+.download-btn {
+    background: white;
+    color: #333;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-icon {
+    font-size: 1.5rem;
+}
+
+.btn-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.btn-text span {
+    font-size: 0.8rem;
+}
+
+.btn-text strong {
+    font-size: 1rem;
+}
+
+/* Футер */
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 2rem 0 1rem;
+    border-top: 1px solid #333;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.footer-logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.social-links span {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.copyright {
+    color: #999;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Планшетная версия */
+@media (min-width: 768px) {
+    .container {
+        padding: 0 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+    
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    
+    .beer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    
+    .app-showcase {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 3rem;
+    }
+    
+    .download-buttons {
+        max-width: 100%;
+    }
+}
+
+/* Десктопная версия */
+@media (min-width: 1024px) {
+    .mobile-menu-btn {
+        display: none;
+    }
+    
+    .nav-menu {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        width: auto;
+        background: transparent;
+        padding: 0;
+        border: none;
+    }
+    
+    .nav-menu li {
+        margin: 0;
+    }
+    
+    .nav-menu a {
+        padding: 8px 16px;
+        border: none;
+        font-size: 1rem;
+    }
+}
